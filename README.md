@@ -13,7 +13,11 @@ A curated collection of portable AI agent skills for personal, day-to-day workfl
 
 ### Option A: Gemini App (Web / Chrome)
 
-1. Open the folder for the skill you want under `skills/` and download its `SKILL.md` file (or grab a pre-packaged `.zip` from the Releases page).
+1. Download the pre-packaged `.zip` for the skill you want from the [`v1.0.0` release](https://github.com/yehancha/personal-agent-skills/releases/tag/v1.0.0):
+   - [`news-curator.zip`](https://github.com/yehancha/personal-agent-skills/releases/download/v1.0.0/news-curator.zip)
+   - [`gtd-todoist-system.zip`](https://github.com/yehancha/personal-agent-skills/releases/download/v1.0.0/gtd-todoist-system.zip)
+
+   *(Alternatively, open the skill's folder under `skills/` and download its `SKILL.md` directly.)*
 2. In Gemini on the web, go to **Customize > Skills > Upload skill** (or open `chrome://skills` in Chrome) and upload the file.
 3. Follow the skill's `README.md` to connect its required tools or templates.
 

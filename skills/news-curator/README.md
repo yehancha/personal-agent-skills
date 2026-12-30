@@ -61,8 +61,8 @@ Copy your spreadsheet ID from the URL (`https://docs.google.com/spreadsheets/d/<
 
 ### Option A: Gemini App (Web / Chrome)
 
-1. Download `SKILL.md` from this folder (and optionally replace `<YOUR_SPREADSHEET_ID>` with your Sheet ID).
-2. In Gemini on the web, go to **Customize > Skills > Upload skill** (or open `chrome://skills` in Chrome) and upload `SKILL.md`.
+1. Download [`news-curator.zip`](https://github.com/yehancha/personal-agent-skills/releases/download/v1.0.0/news-curator.zip) from the [`v1.0.0` release](https://github.com/yehancha/personal-agent-skills/releases/tag/v1.0.0) (or download `SKILL.md` from this folder if you want to replace `<YOUR_SPREADSHEET_ID>` with your Sheet ID first).
+2. In Gemini on the web, go to **Customize > Skills > Upload skill** (or open `chrome://skills` in Chrome) and upload the `.zip` or `SKILL.md` file.
 3. Ensure Google Workspace is enabled in your Gemini Apps/Extensions settings.
 
 ### Option B: Antigravity / Gemini CLI / Compatible Agents
