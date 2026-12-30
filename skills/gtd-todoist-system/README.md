@@ -1,5 +1,7 @@
 # GTD Todoist System Skill (`gtd-todoist-system`)
 
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/yehancha-gtd-todoist-system/badge)](https://www.skillsdirectory.com/skills/yehancha-gtd-todoist-system)
+
 An AI agent skill (`SKILL.md`) that turns your assistant into a strict, faithful **Getting Things Done (GTD)** operator for Todoist. It enforces Inbox Zero clarifying, workstream-level `@Next` hygiene, a 4-tier Someday/Maybe bench with age caps, Four-Criteria task selection, 5-layer trip stacking, and the 5-step Natural Planning Model (NPM).
 
 ## Key Features

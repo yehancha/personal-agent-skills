@@ -4,10 +4,10 @@ A curated collection of portable AI agent skills for personal, day-to-day workfl
 
 ## Available Skills
 
-| Skill | Description | Prerequisites |
-| :--- | :--- | :--- |
-| **[`news-curator`](./skills/news-curator/)** | High-signal personalized news briefings with multi-source synthesis, delta-only story tracking, and a 5-section tag-scoring engine with time decay. | Google Sheets + Web Search |
-| **[`gtd-todoist-system`](./skills/gtd-todoist-system/)** | Strict Getting Things Done (GTD) operator for Todoist: Inbox Zero clarifying, 4-tier Someday/Maybe with age caps, Four-Criteria task selection, 5-layer trip stacking, Weekly Reviews, and Natural Planning Model (NPM). | Todoist MCP / Integration *(Optional: Google Calendar)* |
+| Skill | Description | Prerequisites | Security |
+| :--- | :--- | :--- | :--- |
+| **[`news-curator`](./skills/news-curator/)** | High-signal personalized news briefings with multi-source synthesis, delta-only story tracking, and a 5-section tag-scoring engine with time decay. | Google Sheets + Web Search | [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/yehancha-news-curator/badge)](https://www.skillsdirectory.com/skills/yehancha-news-curator) |
+| **[`gtd-todoist-system`](./skills/gtd-todoist-system/)** | Strict Getting Things Done (GTD) operator for Todoist: Inbox Zero clarifying, 4-tier Someday/Maybe with age caps, Four-Criteria task selection, 5-layer trip stacking, Weekly Reviews, and Natural Planning Model (NPM). | Todoist MCP / Integration *(Optional: Google Calendar)* | [![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/yehancha-gtd-todoist-system/badge)](https://www.skillsdirectory.com/skills/yehancha-gtd-todoist-system) |
 
 ## Quick Install
 

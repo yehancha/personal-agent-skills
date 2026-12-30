@@ -1,5 +1,7 @@
 # News Curator Skill (`news-curator`)
 
+[![Security: A — Skills Directory](https://www.skillsdirectory.com/api/skills/yehancha-news-curator/badge)](https://www.skillsdirectory.com/skills/yehancha-news-curator)
+
 An AI agent skill (`SKILL.md`) for high-signal, personalized news curation backed by a Google Sheet. Instead of static topic lists or repetitive daily summaries, it synthesizes multi-source clusters, tracks ongoing stories with **delta-only** updates, and adapts to your interests using a 5-section tag-scoring engine with time decay and same-day diminishing returns.
 
 ## Key Features
