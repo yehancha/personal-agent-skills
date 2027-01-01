@@ -63,7 +63,7 @@ Create these 8 pure GTD labels:
 
 ### Option A: Gemini App (Web / Chrome)
 
-1. Download [`gtd-todoist-system.zip`](https://github.com/yehancha/personal-agent-skills/releases/download/v1.0.0/gtd-todoist-system.zip) from the [`v1.0.0` release](https://github.com/yehancha/personal-agent-skills/releases/tag/v1.0.0) (or download `SKILL.md` from this folder).
+1. Download [`gtd-todoist-system.zip`](https://github.com/yehancha/personal-agent-skills/releases/download/v1.1.0/gtd-todoist-system.zip) from the [`v1.1.0` release](https://github.com/yehancha/personal-agent-skills/releases/tag/v1.1.0) (or download `SKILL.md` from this folder).
 2. In Gemini on the web, go to **Customize > Skills > Upload skill** (or open `chrome://skills` in Chrome) and upload the `.zip` or `SKILL.md` file.
 3. Connect your Todoist MCP server / integration (and optionally Google Calendar).
 
