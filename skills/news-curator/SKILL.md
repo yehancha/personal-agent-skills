@@ -1,6 +1,10 @@
 ---
 name: news-curator
 description: Personalized news curation, multi-source synthesis, delta-only story tracking, followed-source polling, tag-based preference learning, and briefing schedule setup/recovery backed by a News Curator Ledger Google Sheet. Use when running daily or on-demand news briefings, processing user news feedback (+N, -N, track N, expand N, mute, pin, follow, unfollow), adding or checking tracked stories, tuning news curator preferences, or setting up, recreating, or rescheduling the recurring news briefing.
+license: MIT
+metadata:
+  author: yehancha
+  version: "1.1.0"
 ---
 
 # News Curator

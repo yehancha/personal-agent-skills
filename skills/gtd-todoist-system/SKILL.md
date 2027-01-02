@@ -1,6 +1,10 @@
 ---
 name: gtd-todoist-system
 description: Manage, audit, and select tasks from a Getting Things Done (GTD) system in Todoist. Use whenever the user mentions Todoist, GTD, inbox processing, project planning, Natural Planning Model (NPM), daily audits, weekly reviews, next actions, Someday/Maybe lists, stalled projects, what to work on next based on context/time/energy, before/after task transitions, or stacking tasks for a trip or errand.
+license: MIT
+metadata:
+  author: yehancha
+  version: "1.0.0"
 ---
 
 # GTD Todoist System
